@@ -1,0 +1,19 @@
+commands: play, pause, seek <seconds>, pos, quit
+[open] file:///home/hatch/workspace/media-projects/test-media/sample.mp4 (headless fakesink)
+[cmd] play
+[state] NULL -> READY
+[state] READY -> PAUSED
+[state] PAUSED -> PLAYING
+[startup] first PLAYING after 0.094s
+[playing] position=0.001s duration=10.000s
+[pos] position=0.895s duration=10.000s
+[cmd] pause
+[paused] position=1.897s duration=10.000s
+[cmd] seek 7.000s -> ok
+[cmd] play
+[state] PLAYING -> PAUSED
+[state] PAUSED -> PAUSED
+[state] PAUSED -> PAUSED
+[state] PAUSED -> PLAYING
+[pos] position=6.999s duration=10.000s
+[exit] clean shutdown

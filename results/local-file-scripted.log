@@ -1,0 +1,18 @@
+[open] file:///home/hatch/workspace/media-projects/test-media/sample.mp4 (headless fakesink)
+[cmd] play
+[state] NULL -> READY
+[state] READY -> PAUSED
+[state] PAUSED -> PLAYING
+[startup] first PLAYING after 0.132s
+[playing] position=0.001s duration=10.000s
+[cmd] pause
+[paused] position=1.870s duration=10.000s
+[state] PLAYING -> PAUSED
+[cmd] seek 5.000s -> ok
+[state] PAUSED -> PAUSED
+[state] PAUSED -> PAUSED
+[cmd] play
+[state] PAUSED -> PLAYING
+[scripted-end] position=6.501s duration=10.000s
+[scripted] done, quitting
+[exit] clean shutdown
